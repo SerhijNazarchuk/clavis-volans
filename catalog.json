@@ -1,0 +1,466 @@
+{
+  "labels": {
+    "metal": [
+      [
+        "gold",
+        "золото",
+        "the sun",
+        "сонце"
+      ],
+      [
+        "silver",
+        "срібло",
+        "the moon",
+        "місяць"
+      ],
+      [
+        "bronze",
+        "бронза",
+        "ancient bronze",
+        "давня бронза"
+      ],
+      [
+        "black iron",
+        "чорне залізо",
+        "dark iron",
+        "темне залізо"
+      ]
+    ],
+    "shape": [
+      [
+        "fleur-de-lis",
+        "лілія",
+        "fleur-de-lis",
+        "лілія"
+      ],
+      [
+        "compass star",
+        "зірка компаса",
+        "compass star",
+        "зірка компаса"
+      ],
+      [
+        "flower",
+        "квітка",
+        "flower",
+        "квітка"
+      ],
+      [
+        "serpent",
+        "змія",
+        "serpent",
+        "змія"
+      ],
+      [
+        "heart",
+        "серце",
+        "heart",
+        "серце"
+      ],
+      [
+        "owl",
+        "сова",
+        "owl",
+        "сова"
+      ],
+      [
+        "floral cross",
+        "квітковий хрест",
+        "floral cross",
+        "квітковий хрест"
+      ],
+      [
+        "moon and star",
+        "місяць і зірка",
+        "moon and star",
+        "місяць і зірка"
+      ],
+      [
+        "tree of life",
+        "дерево життя",
+        "tree of life",
+        "дерево життя"
+      ],
+      [
+        "lantern",
+        "ліхтар",
+        "lantern",
+        "ліхтар"
+      ],
+      [
+        "gothic arch",
+        "готична арка",
+        "gothic arch",
+        "готична арка"
+      ],
+      [
+        "sun",
+        "сонце",
+        "sun",
+        "сонце"
+      ]
+    ],
+    "wing": [
+      [
+        "feather",
+        "пташині",
+        "feather",
+        "пташині"
+      ],
+      [
+        "butterfly",
+        "метелика",
+        "butterfly",
+        "метелика"
+      ],
+      [
+        "dragonfly",
+        "бабки",
+        "dragonfly",
+        "бабки"
+      ],
+      [
+        "bat",
+        "кажана",
+        "bat",
+        "кажана"
+      ]
+    ],
+    "damage": [
+      [
+        "intact",
+        "без пошкоджень",
+        "intact",
+        "без пошкоджень"
+      ],
+      [
+        "damaged wing",
+        "пошкоджене крило",
+        "damaged wing",
+        "пошкоджене крило"
+      ],
+      [
+        "bent tooth",
+        "зігнутий зубець",
+        "bent tooth",
+        "зігнутий зубець"
+      ],
+      [
+        "crack",
+        "тріщина",
+        "crack",
+        "тріщина"
+      ],
+      [
+        "asymmetry",
+        "асиметрія",
+        "asymmetry",
+        "асиметрія"
+      ]
+    ]
+  },
+  "templates": [
+    {
+      "fields": [
+        "metal",
+        "shape"
+      ],
+      "en": "Hear my secret: {0}. {1}.",
+      "ua": "Почуй мою таємницю: {0}. {1}."
+    },
+    {
+      "fields": [
+        "metal",
+        "shape"
+      ],
+      "en": "Among the restless keys, seek me. {0}. {1}.",
+      "ua": "Шукай мене серед невгамовних ключів. {0}. {1}."
+    },
+    {
+      "fields": [
+        "metal",
+        "shape"
+      ],
+      "en": "The ancient lock knows me. {0}. {1}.",
+      "ua": "Стародавній замок знає мене. {0}. {1}."
+    },
+    {
+      "fields": [
+        "metal",
+        "shape"
+      ],
+      "en": "Two signs betray me. {0}. {1}.",
+      "ua": "Дві ознаки видають мене. {0}. {1}."
+    },
+    {
+      "fields": [
+        "metal",
+        "wing"
+      ],
+      "en": "Hear my secret: {0}. {1}.",
+      "ua": "Почуй мою таємницю: {0}. {1}."
+    },
+    {
+      "fields": [
+        "metal",
+        "wing"
+      ],
+      "en": "Among the restless keys, seek me. {0}. {1}.",
+      "ua": "Шукай мене серед невгамовних ключів. {0}. {1}."
+    },
+    {
+      "fields": [
+        "metal",
+        "wing"
+      ],
+      "en": "The ancient lock knows me. {0}. {1}.",
+      "ua": "Стародавній замок знає мене. {0}. {1}."
+    },
+    {
+      "fields": [
+        "metal",
+        "wing"
+      ],
+      "en": "Two signs betray me. {0}. {1}.",
+      "ua": "Дві ознаки видають мене. {0}. {1}."
+    },
+    {
+      "fields": [
+        "metal",
+        "damage"
+      ],
+      "en": "Hear my secret: {0}. {1}.",
+      "ua": "Почуй мою таємницю: {0}. {1}."
+    },
+    {
+      "fields": [
+        "metal",
+        "damage"
+      ],
+      "en": "Among the restless keys, seek me. {0}. {1}.",
+      "ua": "Шукай мене серед невгамовних ключів. {0}. {1}."
+    },
+    {
+      "fields": [
+        "metal",
+        "damage"
+      ],
+      "en": "The ancient lock knows me. {0}. {1}.",
+      "ua": "Стародавній замок знає мене. {0}. {1}."
+    },
+    {
+      "fields": [
+        "metal",
+        "damage"
+      ],
+      "en": "Two signs betray me. {0}. {1}.",
+      "ua": "Дві ознаки видають мене. {0}. {1}."
+    },
+    {
+      "fields": [
+        "shape",
+        "wing"
+      ],
+      "en": "Hear my secret: {0}. {1}.",
+      "ua": "Почуй мою таємницю: {0}. {1}."
+    },
+    {
+      "fields": [
+        "shape",
+        "wing"
+      ],
+      "en": "Among the restless keys, seek me. {0}. {1}.",
+      "ua": "Шукай мене серед невгамовних ключів. {0}. {1}."
+    },
+    {
+      "fields": [
+        "shape",
+        "wing"
+      ],
+      "en": "The ancient lock knows me. {0}. {1}.",
+      "ua": "Стародавній замок знає мене. {0}. {1}."
+    },
+    {
+      "fields": [
+        "shape",
+        "wing"
+      ],
+      "en": "Two signs betray me. {0}. {1}.",
+      "ua": "Дві ознаки видають мене. {0}. {1}."
+    },
+    {
+      "fields": [
+        "shape",
+        "damage"
+      ],
+      "en": "Hear my secret: {0}. {1}.",
+      "ua": "Почуй мою таємницю: {0}. {1}."
+    },
+    {
+      "fields": [
+        "shape",
+        "damage"
+      ],
+      "en": "Among the restless keys, seek me. {0}. {1}.",
+      "ua": "Шукай мене серед невгамовних ключів. {0}. {1}."
+    },
+    {
+      "fields": [
+        "shape",
+        "damage"
+      ],
+      "en": "The ancient lock knows me. {0}. {1}.",
+      "ua": "Стародавній замок знає мене. {0}. {1}."
+    },
+    {
+      "fields": [
+        "shape",
+        "damage"
+      ],
+      "en": "Two signs betray me. {0}. {1}.",
+      "ua": "Дві ознаки видають мене. {0}. {1}."
+    },
+    {
+      "fields": [
+        "wing",
+        "damage"
+      ],
+      "en": "Hear my secret: {0}. {1}.",
+      "ua": "Почуй мою таємницю: {0}. {1}."
+    },
+    {
+      "fields": [
+        "wing",
+        "damage"
+      ],
+      "en": "Among the restless keys, seek me. {0}. {1}.",
+      "ua": "Шукай мене серед невгамовних ключів. {0}. {1}."
+    },
+    {
+      "fields": [
+        "wing",
+        "damage"
+      ],
+      "en": "The ancient lock knows me. {0}. {1}.",
+      "ua": "Стародавній замок знає мене. {0}. {1}."
+    },
+    {
+      "fields": [
+        "wing",
+        "damage"
+      ],
+      "en": "Two signs betray me. {0}. {1}.",
+      "ua": "Дві ознаки видають мене. {0}. {1}."
+    }
+  ],
+  "phrases": {
+    "metal": [
+      [
+        "I gleam like gold",
+        "Я сяю золотом"
+      ],
+      [
+        "I gleam like silver",
+        "Я сяю сріблом"
+      ],
+      [
+        "I wear ancient bronze",
+        "Я вкритий давньою бронзою"
+      ],
+      [
+        "I am dark as black iron",
+        "Я темний, мов чорне залізо"
+      ]
+    ],
+    "shape": [
+      [
+        "My bow resembles fleur-de-lis",
+        "Моя голівка нагадує: лілія"
+      ],
+      [
+        "My bow resembles compass star",
+        "Моя голівка нагадує: зірка компаса"
+      ],
+      [
+        "My bow resembles flower",
+        "Моя голівка нагадує: квітка"
+      ],
+      [
+        "My bow resembles serpent",
+        "Моя голівка нагадує: змія"
+      ],
+      [
+        "My bow resembles heart",
+        "Моя голівка нагадує: серце"
+      ],
+      [
+        "My bow resembles owl",
+        "Моя голівка нагадує: сова"
+      ],
+      [
+        "My bow resembles floral cross",
+        "Моя голівка нагадує: квітковий хрест"
+      ],
+      [
+        "My bow resembles moon and star",
+        "Моя голівка нагадує: місяць і зірка"
+      ],
+      [
+        "My bow resembles tree of life",
+        "Моя голівка нагадує: дерево життя"
+      ],
+      [
+        "My bow resembles lantern",
+        "Моя голівка нагадує: ліхтар"
+      ],
+      [
+        "My bow resembles gothic arch",
+        "Моя голівка нагадує: готична арка"
+      ],
+      [
+        "My bow resembles sun",
+        "Моя голівка нагадує: сонце"
+      ]
+    ],
+    "wing": [
+      [
+        "I fly on feather wings",
+        "Мої крила — пташині"
+      ],
+      [
+        "I fly on butterfly wings",
+        "Мої крила — метелика"
+      ],
+      [
+        "I fly on dragonfly wings",
+        "Мої крила — бабки"
+      ],
+      [
+        "I fly on bat wings",
+        "Мої крила — кажана"
+      ]
+    ],
+    "damage": [
+      [
+        "I bear no scars",
+        "На мені немає шрамів"
+      ],
+      [
+        "One wing is damaged",
+        "Одне крило пошкоджене"
+      ],
+      [
+        "My tooth is bent",
+        "Мій зубець зігнутий"
+      ],
+      [
+        "A crack marks my body",
+        "На моєму тілі тріщина"
+      ],
+      [
+        "My wings are unequal",
+        "Мої крила нерівні"
+      ]
+    ]
+  }
+}
